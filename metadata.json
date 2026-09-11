@@ -1,0 +1,6 @@
+{
+  "name": "Infinity Wedding Planner",
+  "description": "Infinity Wedding Planner & Luxury Events: Plataforma editorial privada y sistema integral de gestión de bodas de alta gama en Cartagena de Indias, Colombia. Incluye The Wedding Journal (reportes de tendencias 2026/2027), curaduría de claustros históricos, gastronomía de autor, contratos digitales autollenables con firma manuscrita, recibos de caja automáticos, plano 2D de locación con rotación 360°, multimoneda (COP, USD, EUR), presupuesto y software Día D.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

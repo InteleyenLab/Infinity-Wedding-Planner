@@ -1,0 +1,45 @@
+{
+  "entities": {
+    "weddings": {
+      "title": "Weddings",
+      "description": "Wedding projects managed by Infinity Wedding Planner",
+      "properties": {
+        "id": { "type": "string" },
+        "userId": { "type": "string" },
+        "details": { "type": "object" },
+        "guests": { "type": "array" },
+        "tables": { "type": "array" },
+        "plans": { "type": "array" },
+        "activePlanId": { "type": "string" },
+        "budget": { "type": "array" },
+        "timeline": { "type": "array" },
+        "vendors": { "type": "array" },
+        "tasks": { "type": "array" },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["id", "details"]
+    },
+    "masterVendors": {
+      "title": "Master Vendors Directory",
+      "description": "Global directory of suppliers in Cartagena",
+      "properties": {
+        "id": { "type": "string" },
+        "businessName": { "type": "string" },
+        "tradeName": { "type": "string" },
+        "category": { "type": "string" },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["id", "businessName"]
+    },
+    "corporateSettings": {
+      "title": "Corporate Settings",
+      "description": "Infinity Wedding Planner corporate and Google Drive settings",
+      "properties": {
+        "driveFolderUrl": { "type": "string" },
+        "gerenciaEmail": { "type": "string" },
+        "companyName": { "type": "string" },
+        "taxId": { "type": "string" }
+      }
+    }
+  }
+}

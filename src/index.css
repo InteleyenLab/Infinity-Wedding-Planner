@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+@theme {
+  /* 🎨 NUEVA PALETA REMASTERIZADA INFINITY EDITORIAL */
+  --color-infinity-sand-light: #F4EDE4;     /* Lino Editorial Claro (versión refinada mate) */
+  --color-infinity-sand: #EFE6DA;           /* Arena Champagne Suave (papel revista) */
+  --color-infinity-sand-dark: #E5D9C8;      /* Arena Media */
+  --color-infinity-sand-deep: #D8C7B2;      /* Arena Tostada */
+  
+  --color-infinity-cream: #FAF7F2;          /* Off-White cálido */
+  --color-infinity-cream-pure: #FCFAF7;     /* Blanco Editorial puro */
+  
+  --color-infinity-taupe: #8B7E74;          /* Mocha Mousse & Taupe editorial suave */
+  --color-infinity-taupe-light: #A8988B;    /* Taupe claro */
+  --color-infinity-taupe-dark: #6E6259;     /* Taupe profundo */
+  
+  --color-infinity-gold: #C9B896;           /* Oro Fino Infinity (champagne satinado, no amarillo) */
+  --color-infinity-gold-dark: #A89269;      /* Oro Antiguo */
+  --color-infinity-gold-light: #DFD3B8;     /* Oro Pálido */
+  --color-infinity-gold-muted: #D1C4A8;     /* Oro Seda */
+  
+  --color-infinity-dark: #181818;           /* Negro Editorial */
+  --color-infinity-charcoal: #242220;       /* Carbón Mate */
+  --color-infinity-espresso: #332C26;       /* Espresso Suave */
+  
+  --color-infinity-text-dark: #181818;
+  --color-infinity-text-muted: #8B7E74;
+  --color-infinity-border: #EFE6DA;
+  --color-infinity-border-gold: rgba(201, 184, 150, 0.4);
+}
+
+@layer base {
+  body {
+    font-family: 'Manrope', 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: #FCFAF7;
+    color: #181818;
+    letter-spacing: -0.01em;
+  }
+  
+  h1, h2, h3, h4, .font-editorial, .font-serif-luxury {
+    font-family: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
+    letter-spacing: -0.02em;
+    font-feature-settings: "liga", "clig", "dlig";
+  }
+  
+  .font-script, .font-cursive, .font-luxury-script, .font-natural-title {
+    font-family: 'Alex Brush', 'Great Vibes', cursive;
+    letter-spacing: 0.02em;
+  }
+
+  .font-sans-editorial {
+    font-family: 'Manrope', 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+}
+
+/* Custom scrollbar for tables and 2D canvas */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: #FCFAF7;
+}
+::-webkit-scrollbar-thumb {
+  background: #C9B896;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #A89269;
+}
+
+/* Luxury Editorial Animations */
+@keyframes fadeInEditorial {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-editorial {
+  animation: fadeInEditorial 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Print styles */
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 12mm 15mm;
+  }
+  
+  html, body {
+    background: #ffffff !important;
+    color: #181818 !important;
+    font-size: 11pt !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+  
+  /* Hide UI elements on print */
+  header, nav, footer, .no-print, [role="tablist"] {
+    display: none !important;
+  }
+
+  /* Ensure printable paper expands correctly */
+  #printable-contract-paper, .print-card {
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+}
